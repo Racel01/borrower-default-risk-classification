@@ -1,0 +1,15 @@
+# Dataset (download from Kaggle, see README)
+credit_risk_dataset.csv
+*.csv
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
